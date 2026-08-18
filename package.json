@@ -1,0 +1,30 @@
+{
+  "name": "mt-zalo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "zalo.js",
+  "scripts": {
+    "start": "node zalo.js",
+    "dev": "node --watch zalo.js",
+    "check": "node --check zalo.js"
+  },
+  "dependencies": {
+    "axios": "^1.19.0",
+    "canvas": "^3.2.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "figlet": "^1.11.4",
+    "fs-extra": "^11.4.0",
+    "jimp": "^1.6.1",
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.3",
+    "sql.js": "^1.14.2",
+    "zca-mt": "^1.2.2",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

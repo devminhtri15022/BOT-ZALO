@@ -1,0 +1,10 @@
+node_modules
+.env
+App/Session.json
+session*.json
+qr.png
+*.log
+Data/*.db
+Data/*.db-journal
+.DS_Store
+*.tmp
